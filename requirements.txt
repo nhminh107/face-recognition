@@ -1,0 +1,6 @@
+facenet_pytorch
+Pillow
+chromadb
+pydantic
+fastapi
+python-multipart
