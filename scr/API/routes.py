@@ -15,15 +15,20 @@ detector = FaceDetector()
 
 @router.post("/create-face")
 async def create_face_endpoint(
-        info: Info = Depends(),
+        id: str = Form(...),
+        name: str = Form(...),
         file: UploadFile = File(...)
 ):
-    image_data =  await file.read()
+    image_data = await file.read()
     img = Image.open(io.BytesIO(image_data))
 
-    recognizer.add_face_to_db(face_id=info.id, face_name=info.name, face_tensor=detector.get_face_tensor(img))
+    recognizer.add_face_to_db(
+        face_id=id,
+        face_name=name,
+        face_tensor=detector.get_face_tensor(img)
+    )
 
-    return {"status": "received", "name": info.name}
+    return {"status": "received", "name": name}
 
 @router.post("/verify")
 async def verify_face(
