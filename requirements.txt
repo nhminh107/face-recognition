@@ -4,3 +4,4 @@ chromadb
 pydantic
 fastapi
 python-multipart
+uvicorn
