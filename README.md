@@ -8,6 +8,7 @@ Hệ thống cung cấp API quản lý đăng ký và nhận diện khuôn mặt
 - **Tài liệu API (Backend Swagger UI):** [Khám phá API tại Render](https://face-recognition-6241.onrender.com/docs)
 - **Backend Root URL:** `https://face-recognition-6241.onrender.com/`
 
+Hiện tại đã triển khai nhưng do giới hạn của Backend (Phiên bản Free) nên ứng dụng chưa chạy được
 ## ✨ Các tính năng chính
 
 - **Đăng ký khuôn mặt mới:** Chụp ảnh trực tiếp từ camera hoặc tải ảnh lên để lưu trữ thông tin (Mã ID, Tên) và biểu diễn vector của khuôn mặt.
